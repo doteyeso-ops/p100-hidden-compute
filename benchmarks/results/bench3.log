@@ -1,0 +1,40 @@
+=== device ===
+name                               Tesla P100-PCIE-16GB
+compute capability                 6.0
+multiProcessorCount                56
+maxThreadsPerMultiProcessor        2048
+regsPerMultiprocessor              65536
+sharedMemPerMultiprocessor         65536
+warpSize                           32
+memoryClockRate(kHz)               715000
+memoryBusWidth(bits)               4096
+l2CacheSize(bytes)                 4194304
+clockRate(kHz)                     1328500
+persistingL2CacheMaxSize           0
+concurrentKernels                  1
+canMapHostMemory                   1
+unifiedAddressing                  1
+managedMemory                      1
+eccEnabled                         0
+tccDriver                          0
+pciDeviceID                        0x0
+pci bus                            0:3.0
+global L1/L2                       4194304 / 0 bits
+driver/runtime CUDA                13 / 12
+singleToDoublePrecisionPerfRatio   2
+asyncEngineCount                   2
+streamPrioritiesSupported          1
+measured SM clock (calibrated)     1328.8 MHz
+fp32_fma                 8700.063 GFLOP/s    91.3% of spec(56 SM)   smclk   1329 MHz   effSM  51.15
+fp64_fma                 4758.361 GFLOP/s    99.9% of spec(56 SM)   smclk   1329 MHz   effSM  55.95
+fp16x2_fma              17396.540 GFLOP/s    91.3% of spec(56 SM)   smclk   1329 MHz   effSM  51.14
+int32_imad               6147.387 GFLOP/s   129.1% of spec(56 SM)   smclk   1329 MHz   effSM  72.28
+mem_copy                  513.124 GB/s (r+w)
+mem_read                  605.195 GB/s (read)
+l2_read                  1397.170 GB/s (L2-resident)
+smem_read                8311.568 GB/s aggregate   smclk 1322 MHz
+pcie_h2d                    6.030 GB/s (H2D, 512 MiB)
+pcie_d2h                    6.509 GB/s (D2H)
+launch_latency              2.296 us/launch
+concurrent_kernels     serial 0.004 s vs 2-stream 0.004 s  (overlap ratio 1.00)
+CUDA ERROR cudaMalloc(&A, (size_t)N * N * 4) at benchmarks/bench.cu:417 -> out of memory

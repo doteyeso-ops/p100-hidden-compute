@@ -1,0 +1,43 @@
+=== device ===
+name                               Tesla P100-PCIE-16GB
+compute capability                 6.0
+multiProcessorCount                56
+maxThreadsPerMultiProcessor        2048
+regsPerMultiprocessor              65536
+sharedMemPerMultiprocessor         65536
+warpSize                           32
+memoryClockRate(kHz)               715000
+memoryBusWidth(bits)               4096
+l2CacheSize(bytes)                 4194304
+clockRate(kHz)                     1328500
+persistingL2CacheMaxSize           0
+concurrentKernels                  1
+canMapHostMemory                   1
+unifiedAddressing                  1
+managedMemory                      1
+eccEnabled                         0
+tccDriver                          0
+pciDeviceID                        0x0
+pci bus                            0:3.0
+global L1/L2                       4194304 / 0 bits
+driver/runtime CUDA                13 / 12
+singleToDoublePrecisionPerfRatio   2
+asyncEngineCount                   2
+streamPrioritiesSupported          1
+measured SM clock (calibrated)     1328.8 MHz
+fp32_fma                 8696.951 GFLOP/s    91.3% of spec(56 SM)   smclk   1329 MHz   effSM  51.13
+fp64_fma                 4642.135 GFLOP/s    97.5% of spec(56 SM)   smclk   1329 MHz   effSM  54.59
+fp16x2_fma              17195.870 GFLOP/s    90.3% of spec(56 SM)   smclk   1329 MHz   effSM  50.55
+int32_imad               6145.213 GFLOP/s   129.0% of spec(56 SM)   smclk   1329 MHz   effSM  72.26
+mem_copy                  511.123 GB/s (r+w)
+mem_read                  603.508 GB/s (read)
+l2_read                  1397.170 GB/s (L2-resident)
+smem_read                8301.701 GB/s aggregate   smclk 1319 MHz
+pcie_h2d                    5.688 GB/s (H2D, 512 MiB)
+pcie_d2h                    6.495 GB/s (D2H)
+launch_latency              2.278 us/launch
+concurrent_kernels     serial 0.004 s vs 2-stream 0.004 s  (overlap ratio 0.99)
+cublas_sgemm                8.331 TFLOPS (SGEMM 4096^3)
+cublas_dgemm                4.519 TFLOPS (DGEMM 4096^3)
+
+wrote benchmarks/results/bench2.json

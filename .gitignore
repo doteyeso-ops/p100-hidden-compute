@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+benchmarks/bench
+benchmarks/smcount_probe
+benchmarks/inference_shapes
+*.o

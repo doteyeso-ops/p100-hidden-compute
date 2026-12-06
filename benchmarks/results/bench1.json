@@ -1,0 +1,17 @@
+{
+  "device": {"name": "Tesla P100-PCIE-16GB", "cc": "6.0", "sm_count": 56, "regs_per_sm": 65536, "smem_per_sm": 65536, "warp": 32, "l2": 4194304, "mem_bus_bits": 4096, "mem_clock_khz": 715000, "nominal_clock_khz": 1328500, "ecc": 0, "pci_id": "0x0", "single_double_ratio": 2},
+  "fp32_fma": {"ops_per_sec": 8.613476e+12, "gops": 8613.4755, "sm_clock_hz": 2.529915e+08, "effective_sms": 265.9883, "frac_of_spec": 4.7498, "secs": 0.051129},
+  "fp64_fma": {"ops_per_sec": 4.757632e+12, "gops": 4757.6322, "sm_clock_hz": 2.511263e+08, "effective_sms": 296.0184, "frac_of_spec": 5.2860, "secs": 0.092567},
+  "fp16x2_fma": {"ops_per_sec": 1.739323e+13, "gops": 17393.2313, "sm_clock_hz": 2.512119e+08, "effective_sms": 270.4582, "frac_of_spec": 4.8296, "secs": 0.050641},
+  "int32_imad": {"ops_per_sec": 6.146794e+12, "gops": 6146.7936, "sm_clock_hz": 2.419170e+08, "effective_sms": 397.0108, "frac_of_spec": 7.0895, "secs": 0.035824},
+  "mem_copy_gbs": 514.1614,
+  "mem_read_gbs": 605.2168,
+  "l2_read_gbs": 1401.8396,
+  "smem_gbs": 8310.3632,
+  "h2d_gbs": 6.0426,
+  "d2h_gbs": 6.5054,
+  "launch_latency_us": 2.3804,
+  "concurrent_2stream_secs": 0.004213,
+  "cublas_sgemm_tflops": 8.0320,
+  "cublas_dgemm_tflops": 4.5250
+}

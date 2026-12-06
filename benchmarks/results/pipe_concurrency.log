@@ -1,0 +1,12 @@
+calibrated SM clock: 1328.8 MHz   SMs: 56
+
+pipe-rate test (FLOP/SM/cycle, FP32 model ceiling = 128)
+  FADD only    4477.4 GFLOP/s     60.2 per SM/cycle    47.0% of 128   effSM 26.32
+  FMUL only    4477.7 GFLOP/s     60.2 per SM/cycle    47.0% of 128   effSM 26.33
+  FFMA         8700.2 GFLOP/s    116.9 per SM/cycle    91.3% of 128   effSM 51.15
+
+concurrency test: occupancy 1 block/SM at 40 KiB, 28 blocks per stream
+  one 56-block kernel         3.87 ms
+  two 28-block, serial        7.72 ms
+  two 28-block, 2 streams     3.87 ms   -> speedup 1.99x vs serial
+  VERDICT: kernels DO overlap (concurrent execution present)

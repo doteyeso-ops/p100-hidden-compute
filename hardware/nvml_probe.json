@@ -1,0 +1,61 @@
+{
+  "nvml_version": 0,
+  "device_count": 1,
+  "driver_version": "580.178.04",
+  "devices": [
+    {
+      "index": 0,
+      "name": "ret=7",
+      "vbios": "ret=7",
+      "serial": "0320318124462",
+      "board_part_number": "900-2H400-0100-030",
+      "uuid": "ret=7",
+      "pci": {
+        "busId": "00000000:03:00.0",
+        "deviceId": "0x15f810de",
+        "subSystemId": "0x118f10de"
+      },
+      "num_gpu_cores": 3584,
+      "compute_capability": "6",
+      "memory": {
+        "total_mib": 16384,
+        "used_mib": 7278,
+        "free_mib": 9105
+      },
+      "utilization": {
+        "gpu_pct": 0,
+        "mem_pct": 0
+      },
+      "clocks_mhz": {
+        "sm": 0,
+        "mem": 0
+      },
+      "temp_c": 31,
+      "power_mw": 34888,
+      "power_limit_mw": 250000,
+      "power_limit_range_mw": [
+        125000,
+        0
+      ],
+      "power_limit_default_mw": 250000,
+      "power_limit_enforced_mw": 250000,
+      "ecc": {
+        "current": 0,
+        "pending": 0
+      },
+      "pcie_gen_current": 3,
+      "pcie_gen_max": 3,
+      "pcie_width_current": 8,
+      "pcie_width_max": 16,
+      "perf_state": "P0",
+      "throttle_reasons": [
+        "None"
+      ],
+      "inforom_version": {
+        "0": 3223089,
+        "1": 3223092
+      },
+      "mig_supported": "present-symbol"
+    }
+  ]
+}

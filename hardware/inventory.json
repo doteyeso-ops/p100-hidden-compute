@@ -1,0 +1,758 @@
+{
+  "generated_utc": "2026-11-12T04:14:46.030982+00:00",
+  "host": "user-A320MH",
+  "kernel": "7.0.0-38-generic",
+  "nvidia_smi_L": [
+    "GPU 0: Tesla P100-PCIE-16GB (UUID: GPU-64adce08-eee5-7242-330b-a92a40d935c5)"
+  ],
+  "query": {
+    "error": "Field \"pci.subsystem_id\" is not a valid field to query.\n\n"
+  },
+  "nvidia_smi_qx": {
+    "timestamp": "Wed Nov 11 22:14:46 2026",
+    "driver_version": "580.178.04",
+    "cuda_version": "13.0",
+    "attached_gpus": "1",
+    "gpu": {
+      "@id": "00000000:03:00.0",
+      "product_name": "Tesla P100-PCIE-16GB",
+      "product_brand": "Tesla",
+      "product_architecture": "Pascal",
+      "display_mode": "Requested functionality has been deprecated",
+      "display_attached": "No",
+      "display_active": "Disabled",
+      "persistence_mode": "Disabled",
+      "addressing_mode": "N/A",
+      "mig_mode": {
+        "current_mig": "N/A",
+        "pending_mig": "N/A"
+      },
+      "mig_devices": "None",
+      "accounting_mode": "Disabled",
+      "accounting_mode_buffer_size": "4000",
+      "driver_model": {
+        "current_dm": "N/A",
+        "pending_dm": "N/A"
+      },
+      "serial": "0320318124462",
+      "uuid": "GPU-64adce08-eee5-7242-330b-a92a40d935c5",
+      "pdi": "0x4e32ffc4d20f",
+      "minor_number": "0",
+      "vbios_version": "86.00.4D.00.01",
+      "multigpu_board": "No",
+      "board_id": "0x300",
+      "board_part_number": "900-2H400-0100-030",
+      "gpu_part_number": "15F8-892-A1",
+      "gpu_fru_part_number": "N/A",
+      "platformInfo": {
+        "chassis_serial_number": "N/A",
+        "slot_number": "N/A",
+        "tray_index": "N/A",
+        "host_id": "N/A",
+        "peer_type": "N/A",
+        "module_id": "1",
+        "gpu_fabric_guid": "N/A"
+      },
+      "inforom_version": {
+        "img_version": "H400.0201.00.08",
+        "oem_object": "1.1",
+        "ecc_object": "4.1",
+        "pwr_object": "N/A"
+      },
+      "inforom_bbx_flush": {
+        "latest_timestamp": "N/A",
+        "latest_duration": "N/A"
+      },
+      "gpu_operation_mode": {
+        "current_gom": "N/A",
+        "pending_gom": "N/A"
+      },
+      "c2c_mode": "N/A",
+      "gpu_virtualization_mode": {
+        "virtualization_mode": "None",
+        "host_vgpu_mode": "N/A",
+        "vgpu_heterogeneous_mode": "N/A"
+      },
+      "gpu_recovery_action": "None",
+      "gsp_firmware_version": "N/A",
+      "ibmnpu": {
+        "relaxed_ordering_mode": "N/A"
+      },
+      "pci": {
+        "pci_bus": "03",
+        "pci_device": "00",
+        "pci_domain": "0000",
+        "pci_base_class": "3",
+        "pci_sub_class": "0",
+        "pci_device_id": "15F810DE",
+        "pci_bus_id": "00000000:03:00.0",
+        "pci_sub_system_id": "118F10DE",
+        "pci_gpu_link_info": {
+          "pcie_gen": {
+            "max_link_gen": "3",
+            "current_link_gen": "3",
+            "device_current_link_gen": "3",
+            "max_device_link_gen": "3",
+            "max_host_link_gen": "3"
+          },
+          "link_widths": {
+            "max_link_width": "16x",
+            "current_link_width": "8x"
+          }
+        },
+        "pci_bridge_chip": {
+          "bridge_chip_type": "N/A",
+          "bridge_chip_fw": "N/A"
+        },
+        "replay_counter": "0",
+        "replay_rollover_counter": "0",
+        "tx_util": "0 KB/s",
+        "rx_util": "0 KB/s",
+        "atomic_caps_outbound": "N/A",
+        "atomic_caps_inbound": "N/A"
+      },
+      "fan_speed": "N/A",
+      "performance_state": "P0",
+      "clocks_event_reasons": {
+        "clocks_event_reason_gpu_idle": "Not Active",
+        "clocks_event_reason_applications_clocks_setting": "Not Active",
+        "clocks_event_reason_sw_power_cap": "Not Active",
+        "clocks_event_reason_hw_slowdown": "Not Active",
+        "clocks_event_reason_hw_thermal_slowdown": "Not Active",
+        "clocks_event_reason_hw_power_brake_slowdown": "Not Active",
+        "clocks_event_reason_sync_boost": "Not Active",
+        "clocks_event_reason_sw_thermal_slowdown": "Not Active",
+        "clocks_event_reason_display_clocks_setting": "Not Active"
+      },
+      "clocks_event_reasons_counters": {
+        "clocks_event_reasons_counters_sw_power_cap": "390128 us",
+        "clocks_event_reasons_counters_sync_boost": "0 us",
+        "clocks_event_reasons_counters_sw_therm_slowdown": "N/A",
+        "clocks_event_reasons_counters_hw_therm_slowdown": "0 us",
+        "clocks_event_reasons_counters_hw_power_brake": "0 us"
+      },
+      "sparse_operation_mode": "N/A",
+      "fb_memory_usage": {
+        "total": "16384 MiB",
+        "reserved": "115 MiB",
+        "used": "7165 MiB",
+        "free": "9106 MiB"
+      },
+      "bar1_memory_usage": {
+        "total": "256 MiB",
+        "used": "2 MiB",
+        "free": "254 MiB"
+      },
+      "cc_protected_memory_usage": {
+        "total": "0 MiB",
+        "used": "0 MiB",
+        "free": "0 MiB"
+      },
+      "compute_mode": "Default",
+      "utilization": {
+        "gpu_util": "0 %",
+        "memory_util": "0 %",
+        "encoder_util": "0 %",
+        "decoder_util": "0 %",
+        "jpeg_util": "N/A",
+        "ofa_util": "N/A"
+      },
+      "encoder_stats": {
+        "session_count": "0",
+        "average_fps": "0",
+        "average_latency": "0"
+      },
+      "fbc_stats": {
+        "session_count": "0",
+        "average_fps": "0",
+        "average_latency": "0"
+      },
+      "dram_encryption_mode": {
+        "current_dram_encryption": "N/A",
+        "pending_dram_encryption": "N/A"
+      },
+      "ecc_mode": {
+        "current_ecc": "Disabled",
+        "pending_ecc": "Disabled"
+      },
+      "ecc_errors": {
+        "volatile": {
+          "single_bit": {
+            "device_memory": "N/A",
+            "register_file": "N/A",
+            "l1_cache": "N/A",
+            "l2_cache": "N/A",
+            "texture_memory": "N/A",
+            "texture_shm": "N/A",
+            "cbu": "N/A",
+            "total": "N/A"
+          },
+          "double_bit": {
+            "device_memory": "N/A",
+            "register_file": "N/A",
+            "l1_cache": "N/A",
+            "l2_cache": "N/A",
+            "texture_memory": "N/A",
+            "texture_shm": "N/A",
+            "cbu": "N/A",
+            "total": "N/A"
+          }
+        },
+        "aggregate": {
+          "single_bit": {
+            "device_memory": "N/A",
+            "register_file": "N/A",
+            "l1_cache": "N/A",
+            "l2_cache": "N/A",
+            "texture_memory": "N/A",
+            "texture_shm": "N/A",
+            "cbu": "N/A",
+            "total": "N/A"
+          },
+          "double_bit": {
+            "device_memory": "N/A",
+            "register_file": "N/A",
+            "l1_cache": "N/A",
+            "l2_cache": "N/A",
+            "texture_memory": "N/A",
+            "texture_shm": "N/A",
+            "cbu": "N/A",
+            "total": "N/A"
+          }
+        }
+      },
+      "retired_pages": {
+        "multiple_single_bit_retirement": {
+          "retired_count": "0",
+          "retired_pagelist": {}
+        },
+        "double_bit_retirement": {
+          "retired_count": "0",
+          "retired_pagelist": {}
+        },
+        "pending_blacklist": "No",
+        "pending_retirement": "No"
+      },
+      "remapped_rows": "N/A",
+      "temperature": {
+        "gpu_temp": "30 C",
+        "gpu_temp_tlimit": "N/A",
+        "gpu_temp_max_threshold": "85 C",
+        "gpu_temp_slow_threshold": "82 C",
+        "gpu_temp_max_gpu_threshold": "N/A",
+        "gpu_target_temperature": "N/A",
+        "memory_temp": "N/A",
+        "gpu_temp_max_mem_threshold": "N/A"
+      },
+      "supported_gpu_target_temp": {
+        "gpu_target_temp_min": "N/A",
+        "gpu_target_temp_max": "N/A"
+      },
+      "gpu_power_readings": {
+        "power_state": "P0",
+        "average_power_draw": "N/A",
+        "instant_power_draw": "30.53 W",
+        "current_power_limit": "250.00 W",
+        "requested_power_limit": "250.00 W",
+        "default_power_limit": "250.00 W",
+        "min_power_limit": "125.00 W",
+        "max_power_limit": "250.00 W"
+      },
+      "gpu_memory_power_readings": {
+        "average_power_draw": "N/A",
+        "instant_power_draw": "N/A"
+      },
+      "module_power_readings": {
+        "power_state": "P0",
+        "average_power_draw": "N/A",
+        "instant_power_draw": "N/A",
+        "current_power_limit": "N/A",
+        "requested_power_limit": "N/A",
+        "default_power_limit": "N/A",
+        "min_power_limit": "N/A",
+        "max_power_limit": "N/A"
+      },
+      "power_smoothing": "N/A",
+      "power_profiles": {
+        "power_profile_requested_profiles": "N/A",
+        "power_profile_enforced_profiles": "N/A"
+      },
+      "clocks": {
+        "graphics_clock": "1189 MHz",
+        "sm_clock": "1189 MHz",
+        "mem_clock": "715 MHz",
+        "video_clock": "1075 MHz"
+      },
+      "applications_clocks": {
+        "graphics_clock": "1189 MHz",
+        "mem_clock": "715 MHz"
+      },
+      "default_applications_clocks": {
+        "graphics_clock": "1189 MHz",
+        "mem_clock": "715 MHz"
+      },
+      "deferred_clocks": {
+        "mem_clock": "N/A"
+      },
+      "max_clocks": {
+        "graphics_clock": "1328 MHz",
+        "sm_clock": "1328 MHz",
+        "mem_clock": "715 MHz",
+        "video_clock": "1328 MHz"
+      },
+      "max_customer_boost_clocks": {
+        "graphics_clock": "1328 MHz"
+      },
+      "clock_policy": {
+        "auto_boost": "N/A",
+        "auto_boost_default": "N/A"
+      },
+      "fabric": {
+        "state": "N/A",
+        "status": "N/A",
+        "cliqueId": "N/A",
+        "clusterUuid": "N/A",
+        "health": {
+          "summary": "N/A",
+          "bandwidth": "N/A",
+          "route_recovery_in_progress": "N/A",
+          "route_unhealthy": "N/A",
+          "access_timeout_recovery": "N/A",
+          "incorrect_configuration": "N/A",
+          "partition_assigned": "N/A"
+        }
+      },
+      "supported_clocks": {
+        "supported_mem_clock": {
+          "value": "715 MHz",
+          "supported_graphics_clock": [
+            "1328 MHz",
+            "1316 MHz",
+            "1303 MHz",
+            "1290 MHz",
+            "1278 MHz",
+            "1265 MHz",
+            "1252 MHz",
+            "1240 MHz",
+            "1227 MHz",
+            "1215 MHz",
+            "1202 MHz",
+            "1189 MHz",
+            "1177 MHz",
+            "1164 MHz",
+            "1151 MHz",
+            "1139 MHz",
+            "1126 MHz",
+            "1113 MHz",
+            "1101 MHz",
+            "1088 MHz",
+            "1075 MHz",
+            "1063 MHz",
+            "1050 MHz",
+            "1037 MHz",
+            "1025 MHz",
+            "1012 MHz",
+            "999 MHz",
+            "987 MHz",
+            "974 MHz",
+            "961 MHz",
+            "949 MHz",
+            "936 MHz",
+            "923 MHz",
+            "911 MHz",
+            "898 MHz",
+            "885 MHz",
+            "873 MHz",
+            "860 MHz",
+            "847 MHz",
+            "835 MHz",
+            "822 MHz",
+            "810 MHz",
+            "797 MHz",
+            "784 MHz",
+            "772 MHz",
+            "759 MHz",
+            "746 MHz",
+            "734 MHz",
+            "721 MHz",
+            "708 MHz",
+            "696 MHz",
+            "683 MHz",
+            "670 MHz",
+            "658 MHz",
+            "645 MHz",
+            "632 MHz",
+            "620 MHz",
+            "607 MHz",
+            "594 MHz",
+            "582 MHz",
+            "569 MHz",
+            "556 MHz",
+            "544 MHz"
+          ]
+        }
+      },
+      "processes": {
+        "process_info": {
+          "gpu_instance_id": "N/A",
+          "compute_instance_id": "N/A",
+          "pid": "13371",
+          "type": "C",
+          "process_name": "/home/user/ComfyUI/.venv/bin/python",
+          "used_memory": "7162 MiB"
+        }
+      },
+      "accounted_processes": {},
+      "capabilities": {
+        "egm": "disabled"
+      }
+    }
+  },
+  "lspci_brief": [
+    "0000:02:00.0 VGA compatible controller [0300]: Advanced Micro Devices, Inc. [AMD/ATI] Oland XT [Radeon HD 8670 / R5 340X OEM / R7 250/350/350X OEM] [1002:6610] (rev 83)",
+    "0000:03:00.0 VGA compatible controller [0300]: NVIDIA Corporation GP100GL [Tesla P100 PCIe 16GB] [10de:15f8] (rev a1)"
+  ],
+  "pci_addresses": [
+    "0000:02:00.0",
+    "0000:03:00.0"
+  ],
+  "lspci_detail": {
+    "0000:02:00.0": {
+      "raw": "02:00.0 VGA compatible controller [0300]: Advanced Micro Devices, Inc. [AMD/ATI] Oland XT [Radeon HD 8670 / R5 340X OEM / R7 250/350/350X OEM] [1002:6610] (rev 83) (prog-if 00 [VGA controller])\n\tSubsystem: Dell Radeon R5 340X OEM [1028:0083]\n\tControl: I/O+ Mem+ BusMaster+ SpecCycle- MemWINV- VGASnoop- ParErr- Stepping- SERR- FastB2B- DisINTx+\n\tStatus: Cap+ 66MHz- UDF- FastB2B- ParErr- DEVSEL=fast >TAbort- <TAbort- <MAbort- >SERR- <PERR- INTx-\n\tLatency: 0, Cache Line Size: 64 bytes\n\tInterrupt: pin A routed to IRQ 48\n\tRegion 0: Memory at e0000000 (64-bit, prefetchable) [size=256M]\n\tRegion 2: Memory at fb200000 (64-bit, non-prefetchable) [size=256K]\n\tRegion 4: I/O ports at e000 [size=256]\n\tExpansion ROM at 000c0000 [disabled] [size=128K]\n\tCapabilities: <access denied>\n\tKernel driver in use: amdgpu\n\tKernel modules: radeon, amdgpu\n\n",
+      "kernel_driver_in_use": "amdgpu",
+      "kernel_modules": "radeon, amdgpu",
+      "region0": "Memory at e0000000 (64-bit, prefetchable) [size=256M]",
+      "subsystem": "Dell Radeon R5 340X OEM [1028:0083]",
+      "capabilities": "<access denied>",
+      "pcie_capabilities": []
+    },
+    "0000:03:00.0": {
+      "raw": "03:00.0 VGA compatible controller [0300]: NVIDIA Corporation GP100GL [Tesla P100 PCIe 16GB] [10de:15f8] (rev a1) (prog-if 00 [VGA controller])\n\tSubsystem: NVIDIA Corporation GP100GL [Tesla P100 PCIe 16GB] [10de:118f]\n\tControl: I/O+ Mem+ BusMaster+ SpecCycle- MemWINV- VGASnoop- ParErr- Stepping- SERR- FastB2B- DisINTx+\n\tStatus: Cap+ 66MHz- UDF- FastB2B- ParErr- DEVSEL=fast >TAbort- <TAbort- <MAbort- >SERR- <PERR- INTx-\n\tLatency: 0\n\tInterrupt: pin A routed to IRQ 49\n\tRegion 0: Memory at fa000000 (32-bit, non-prefetchable) [size=16M]\n\tRegion 1: Memory at c0000000 (64-bit, prefetchable) [size=256M]\n\tRegion 3: Memory at d0000000 (64-bit, prefetchable) [size=32M]\n\tRegion 5: I/O ports at d000 [size=128]\n\tCapabilities: <access denied>\n\tKernel driver in use: nvidia\n\tKernel modules: nvidiafb, nouveau, nvidia_drm, nvidia\n\n",
+      "kernel_driver_in_use": "nvidia",
+      "kernel_modules": "nvidiafb, nouveau, nvidia_drm, nvidia",
+      "region0": "Memory at fa000000 (32-bit, non-prefetchable) [size=16M]",
+      "region1": "Memory at c0000000 (64-bit, prefetchable) [size=256M]",
+      "region3": "Memory at d0000000 (64-bit, prefetchable) [size=32M]",
+      "region5": "I/O ports at d000 [size=128]",
+      "subsystem": "NVIDIA Corporation GP100GL [Tesla P100 PCIe 16GB] [10de:118f]",
+      "capabilities": "<access denied>",
+      "pcie_capabilities": []
+    }
+  },
+  "sysfs": {
+    "0000:02:00.0": {
+      "path": "/sys/bus/pci/devices/0000:02:00.0",
+      "exists": true,
+      "vendor": "0x1002",
+      "device": "0x6610",
+      "subsystem_vendor": "0x1028",
+      "subsystem_device": "0x0083",
+      "class": "0x030000",
+      "revision": "0x83",
+      "enable": "1",
+      "numa_node": "-1",
+      "current_link_speed": "8.0 GT/s PCIe",
+      "current_link_width": "4",
+      "max_link_speed": "8.0 GT/s PCIe",
+      "max_link_width": "8",
+      "local_cpulist": "0-11",
+      "bars": {
+        "bar0": {
+          "start": "0xe0000000",
+          "end": "0xefffffff",
+          "size_bytes": 268435456,
+          "size_mib": 256.0,
+          "flags": "0x000000000014220c"
+        },
+        "bar1": {
+          "start": "0x0",
+          "end": "0x0",
+          "size_bytes": 1,
+          "size_mib": 0.0,
+          "flags": "0x0000000000000000"
+        },
+        "bar2": {
+          "start": "0xfb200000",
+          "end": "0xfb23ffff",
+          "size_bytes": 262144,
+          "size_mib": 0.25,
+          "flags": "0x0000000000140204"
+        },
+        "bar3": {
+          "start": "0x0",
+          "end": "0x0",
+          "size_bytes": 1,
+          "size_mib": 0.0,
+          "flags": "0x0000000000000000"
+        },
+        "bar4": {
+          "start": "0xe000",
+          "end": "0xe0ff",
+          "size_bytes": 256,
+          "size_mib": 0.0,
+          "flags": "0x0000000000040101"
+        },
+        "bar5": {
+          "start": "0x0",
+          "end": "0x0",
+          "size_bytes": 1,
+          "size_mib": 0.0,
+          "flags": "0x0000000000000000"
+        },
+        "bar6": {
+          "start": "0xc0000",
+          "end": "0xdffff",
+          "size_bytes": 131072,
+          "size_mib": 0.125,
+          "flags": "0x0000000000000212"
+        },
+        "bar7": {
+          "start": "0x0",
+          "end": "0x0",
+          "size_bytes": 1,
+          "size_mib": 0.0,
+          "flags": "0x0000000000000000"
+        },
+        "bar8": {
+          "start": "0x0",
+          "end": "0x0",
+          "size_bytes": 1,
+          "size_mib": 0.0,
+          "flags": "0x0000000000000000"
+        },
+        "bar9": {
+          "start": "0x0",
+          "end": "0x0",
+          "size_bytes": 1,
+          "size_mib": 0.0,
+          "flags": "0x0000000000000000"
+        },
+        "bar10": {
+          "start": "0x0",
+          "end": "0x0",
+          "size_bytes": 1,
+          "size_mib": 0.0,
+          "flags": "0x0000000000000000"
+        },
+        "bar11": {
+          "start": "0x0",
+          "end": "0x0",
+          "size_bytes": 1,
+          "size_mib": 0.0,
+          "flags": "0x0000000000000000"
+        },
+        "bar12": {
+          "start": "0x0",
+          "end": "0x0",
+          "size_bytes": 1,
+          "size_mib": 0.0,
+          "flags": "0x0000000000000000"
+        }
+      },
+      "driver_nvidia": false,
+      "driver_nouveau": false,
+      "driver_vfio-pci": false,
+      "iommu_group": null
+    },
+    "0000:03:00.0": {
+      "path": "/sys/bus/pci/devices/0000:03:00.0",
+      "exists": true,
+      "vendor": "0x10de",
+      "device": "0x15f8",
+      "subsystem_vendor": "0x10de",
+      "subsystem_device": "0x118f",
+      "class": "0x030000",
+      "revision": "0xa1",
+      "enable": "1",
+      "numa_node": "-1",
+      "current_link_speed": "8.0 GT/s PCIe",
+      "current_link_width": "8",
+      "max_link_speed": "8.0 GT/s PCIe",
+      "max_link_width": "16",
+      "local_cpulist": "0-11",
+      "bars": {
+        "bar0": {
+          "start": "0xfa000000",
+          "end": "0xfaffffff",
+          "size_bytes": 16777216,
+          "size_mib": 16.0,
+          "flags": "0x0000000000040200"
+        },
+        "bar1": {
+          "start": "0xc0000000",
+          "end": "0xcfffffff",
+          "size_bytes": 268435456,
+          "size_mib": 256.0,
+          "flags": "0x000000000014220c"
+        },
+        "bar2": {
+          "start": "0x0",
+          "end": "0x0",
+          "size_bytes": 1,
+          "size_mib": 0.0,
+          "flags": "0x0000000000000000"
+        },
+        "bar3": {
+          "start": "0xd0000000",
+          "end": "0xd1ffffff",
+          "size_bytes": 33554432,
+          "size_mib": 32.0,
+          "flags": "0x000000000014220c"
+        },
+        "bar4": {
+          "start": "0x0",
+          "end": "0x0",
+          "size_bytes": 1,
+          "size_mib": 0.0,
+          "flags": "0x0000000000000000"
+        },
+        "bar5": {
+          "start": "0xd000",
+          "end": "0xd07f",
+          "size_bytes": 128,
+          "size_mib": 0.0,
+          "flags": "0x0000000000040101"
+        },
+        "bar6": {
+          "start": "0x0",
+          "end": "0x0",
+          "size_bytes": 1,
+          "size_mib": 0.0,
+          "flags": "0x0000000000000000"
+        },
+        "bar7": {
+          "start": "0x0",
+          "end": "0x0",
+          "size_bytes": 1,
+          "size_mib": 0.0,
+          "flags": "0x0000000000000000"
+        },
+        "bar8": {
+          "start": "0x0",
+          "end": "0x0",
+          "size_bytes": 1,
+          "size_mib": 0.0,
+          "flags": "0x0000000000000000"
+        },
+        "bar9": {
+          "start": "0x0",
+          "end": "0x0",
+          "size_bytes": 1,
+          "size_mib": 0.0,
+          "flags": "0x0000000000000000"
+        },
+        "bar10": {
+          "start": "0x0",
+          "end": "0x0",
+          "size_bytes": 1,
+          "size_mib": 0.0,
+          "flags": "0x0000000000000000"
+        },
+        "bar11": {
+          "start": "0x0",
+          "end": "0x0",
+          "size_bytes": 1,
+          "size_mib": 0.0,
+          "flags": "0x0000000000000000"
+        },
+        "bar12": {
+          "start": "0x0",
+          "end": "0x0",
+          "size_bytes": 1,
+          "size_mib": 0.0,
+          "flags": "0x0000000000000000"
+        }
+      },
+      "driver_nvidia": true,
+      "driver_nouveau": false,
+      "driver_vfio-pci": false,
+      "iommu_group": null
+    }
+  },
+  "primary_pci": "0000:02:00.0",
+  "nvcc": [
+    "Copyright (c) 2005-2023 NVIDIA Corporation",
+    "Built on Fri_Jan__6_16:45:21_PST_2023",
+    "Cuda compilation tools, release 12.0, V12.0.140",
+    "Build cuda_12.0.r12.0/compiler.32267302_0"
+  ],
+  "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+  "nvidia_module": [
+    "filename:       /lib/modules/7.0.0-38-generic/kernel/nvidia-580srv/nvidia.ko",
+    "version:        580.178.04",
+    "license:        NVIDIA"
+  ],
+  "nouveau_gp100_firmware": [
+    "acr",
+    "gr"
+  ],
+  "kernel_cmdline": "BOOT_IMAGE=/boot/vmlinuz-7.0.0-38-generic root=UUID=7decfd9f-d94c-4543-81c5-00c1e0867ee3 ro quiet splash pci=realloc=on vt.handoff=7",
+  "dmesg_nvidia_tail": [],
+  "pci_tree": [
+    "-+-[0000:00]-+-00.0",
+    " |           +-01.0-[01]--",
+    " |           +-01.1-[02]--+-00.0",
+    " |           |            \\-00.1",
+    " |           +-02.0-[03]----00.0",
+    " |           +-03.0-[04]--",
+    " |           +-05.0",
+    " |           +-05.2",
+    " |           +-05.4",
+    " |           +-11.0-[05]----00.0",
+    " |           +-16.0",
+    " |           +-19.0",
+    " |           +-1a.0",
+    " |           +-1b.0",
+    " |           +-1c.0-[06]--",
+    " |           +-1c.2-[07]----00.0",
+    " |           +-1d.0",
+    " |           +-1e.0-[08]--",
+    " |           +-1f.0",
+    " |           +-1f.2",
+    " |           \\-1f.3",
+    " \\-[0000:ff]-+-08.0",
+    "             +-08.3",
+    "             +-08.4",
+    "             +-09.0",
+    "             +-09.3",
+    "             +-09.4",
+    "             +-0a.0",
+    "             +-0a.1",
+    "             +-0a.2",
+    "             +-0a.3",
+    "             +-0b.0",
+    "             +-0b.3",
+    "             +-0c.0",
+    "             +-0c.1",
+    "             +-0c.2",
+    "             +-0c.6",
+    "             +-0c.7",
+    "             +-0d.0",
+    "             +-0d.1",
+    "             +-0d.2",
+    "             +-0d.6",
+    "             +-0e.0",
+    "             +-0e.1",
+    "             +-0f.0",
+    "             +-0f.1",
+    "             +-0f.2",
+    "             +-0f.3",
+    "             +-0f.4",
+    "             +-0f.5",
+    "             +-0f.6",
+    "             +-10.0",
+    "             +-10.1",
+    "             +-10.2",
+    "             +-10.3",
+    "             +-10.4",
+    "             +-10.5",
+    "             +-10.6",
+    "             +-10.7",
+    "             +-11.0",
+    "             +-13.0",
+    "             +-13.1",
+    "             +-13.4",
+    "             +-13.5",
+    "             \\-13.6"
+  ]
+}

@@ -1,0 +1,11 @@
+Q4_0 GEMV, 4096 x 4096 (9.00 MiB of weights+scales), x in smem
+
+  naive (baseline)           0.143 ms      66.0 GB/s
+  tuned,  4 warps/block      0.046 ms     205.8 GB/s   (3.12x naive)
+  tuned,  8 warps/block      0.045 ms     207.7 GB/s   (3.15x naive)
+  tuned, 16 warps/block      0.045 ms     211.9 GB/s   (3.21x naive)
+  loads only (no dequant)   0.028 ms     337.4 GB/s   <-- memory wall
+
+  correctness vs naive: max rel err 0.000e+00, rows off by >1e-3: 0/4096
+  debug: h1[0..3] = -2295.0312 -2295.0312 -2295.0312 -2295.0312
+        h2[0..3] = -2295.0312 -2295.0312 -2295.0312 -2295.0312

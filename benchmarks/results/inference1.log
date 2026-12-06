@@ -1,0 +1,7 @@
+gemv_fp16      0.120 ms     279.6 GB/s weight-stream      8.3 kGEMV/s
+gemv_q4        0.130 ms      72.8 GB/s weight-stream      7.7 kGEMV/s
+hgemm          8.198 ms    16.765 TFLOPS (fp16 in/out, fp16 compute)
+gemv_q4 bs=64      0.134 ms      70.7 GB/s
+gemv_q4 bs=128     0.130 ms      72.7 GB/s
+gemv_q4 bs=256     0.130 ms      72.5 GB/s
+gemv_q4 bs=512     0.129 ms      72.9 GB/s
